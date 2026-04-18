@@ -29,7 +29,7 @@ int contarAcertos(int num[6], int sort[6]){
 
 }
 
-void exibirResultados(int pontos){
+void exibirResultado(int pontos){
     if (pontos == 1){
         printf("\nPerdeu, mas ganhou 1 pontos");
     }

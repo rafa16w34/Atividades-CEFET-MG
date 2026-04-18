@@ -759,7 +759,7 @@ void lista1(){
     while (s!= 0){
 
         printf("\nEscolha qual das questoes gostaria de ver (1,2,3 ou 4)ou digite 0 para voltar para o menu:\n");
-        scanf("%d",s);
+        scanf("%d",&s);
 
         switch(s){
 
@@ -788,6 +788,12 @@ void lista1(){
             break;
         }
     }
+
+}
+
+void aula(){
+
+	printf("Não me lembro o que era essa aula, desculpe..");
 
 }
 
